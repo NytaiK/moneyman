@@ -17,8 +17,8 @@ on:
         required: false
         default: "moneyman:*"
   schedule:
-    # In Israel: [12:05, 00:05] or [13:05, 01:05] on DST
-    - cron: "5 10,22 * * *"
+    # Once a month on the 5th, 14:00 Israel (15:00 on DST)
+    - cron: "0 12 5 * *"
 env:
   REGISTRY: ghcr.io
 jobs:
